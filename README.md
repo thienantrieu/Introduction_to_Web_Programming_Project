@@ -1,6 +1,6 @@
 # Weather App
 
-*Coursework project — CT30A2910 Introduction to Web Programming (Blended teaching, Lappeenranta/Lahti), LUT University, (autumn 2025)*
+*Coursework project — CT30A2910 Introduction to Web Programming, LUT University, (autumn 2025)*
 
 A browser-based weather application built as coursework for *Introduction to Web Programming*. Users can search for a location by coordinates or address, view current conditions plus 24-hour and 7-day forecasts as interactive charts, save favourite locations, and generate a shareable QR code for a location.
 
